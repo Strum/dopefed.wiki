@@ -3,7 +3,7 @@ User manual for dopefed VCV Rack plugin
 ### SwitchedAdder
 
 **Dual summing mixer with on/off/invert switches**
-2 by 5 into 1 summing mixers with switches on the inputs to turn it off or select either the input signal or it's inversion to add to the mix, the outputs have the sum and it's inversion. Useful for combining and varying pitch CV signals a la Stevio.
+2 by 5 into 1 summing mixers with switches on each input to turn it off or select either the input signal or it's inversion to add to the mix, the outputs have the sum and it's inversion. Useful for combining and varying pitch CV signals a la Stevio.
 
 ### SwitchedMux
 **8 to 1 mux with manual selector switch**
