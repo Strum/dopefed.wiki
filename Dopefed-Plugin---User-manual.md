@@ -11,4 +11,4 @@ Too simple
 
 ### SwitchMatrix
 **10 * 10, 3 mode switching matrix**
- : Enables switchable routing and combining of 10 inputs to 10 outputs with each vertical channel having 3 modes of operation, assigned by the switch at the top of each channel. In Mux mode the buttons select 1 of the inputs to route to the output of that channel. In Or mode a logic true appears at the output whenever a positive signal appears at one of the inputs enabled by selecting the desired buttons. In Sum mode the signals routed by the selected buttons are added together and appear at the output of the channel.
+ : Enables switchable routing and combining of 10 inputs to 10 outputs with each vertical channel having 3 modes of operation assigned by the switch at the top of each channel. In Mux mode the buttons select 1 of the inputs to route to the output of that channel. In Or mode a logic true appears at the output whenever a positive signal appears at one of the inputs enabled by selecting the desired buttons. In Sum mode the signals routed by the selected buttons are added together and appear at the output of the channel.
