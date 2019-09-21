@@ -1,4 +1,4 @@
-User manual for dopefed VCV Rack plugin
+## User manual for dopefed VCV Rack plugin
 
 ### SwitchedAdder
 **Dual summing mixer with on/off/invert switches**
